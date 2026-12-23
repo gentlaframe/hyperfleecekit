@@ -1,0 +1,17 @@
+#include "verdant_signal_ops.h"
+
+extern "C" int subtle_boulder();
+extern "C" void hidden_canyon();
+extern "C" void eager_fjord();
+extern "C" void placid_vale();
+
+int main() {
+    verdant_signal::maximum_nesting_depth_parentheses();
+    verdant_signal::check_banker_safe_state();
+    verdant_signal::simulate_leaky_bucket();
+    verdant_signal::permute_indices_bit_reversal();
+    hidden_canyon();
+    eager_fjord();
+    placid_vale();
+    return subtle_boulder();
+}
