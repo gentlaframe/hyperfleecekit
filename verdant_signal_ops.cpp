@@ -103,4 +103,33 @@ void find_duplicate_by_xor() {
     (void)duplicate;
 }
 
+void remove_adjacent_duplicate_chars() {
+    std::string s = "abbaca";
+    std::string stack;
+    for (char c : s) {
+        if (!stack.empty() && stack.back() == c) stack.pop_back();
+        else stack.push_back(c);
+    }
+    std::size_t removed = s.size() - stack.size();
+    (void)removed;
+    (void)stack;
+}
+
+void floor_ceil_sorted_lookup() {
+    std::vector<int> sorted = {5, 10, 15, 20, 25, 30};
+    int queries[4] = {3, 15, 22, 40};
+    int floor_sum = 0, ceil_sum = 0;
+    for (int q : queries) {
+        int floor_v = -1, ceil_v = -1;
+        for (int s : sorted) {
+            if (s <= q) floor_v = s;
+            if (s >= q && ceil_v < 0) ceil_v = s;
+        }
+        if (floor_v >= 0) floor_sum += floor_v;
+        if (ceil_v >= 0) ceil_sum += ceil_v;
+    }
+    (void)floor_sum;
+    (void)ceil_sum;
+}
+
 }

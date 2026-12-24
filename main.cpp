@@ -12,6 +12,8 @@ int main() {
     verdant_signal::permute_indices_bit_reversal();
     verdant_signal::find_max_subarray_kadane();
     verdant_signal::find_duplicate_by_xor();
+    verdant_signal::remove_adjacent_duplicate_chars();
+    verdant_signal::floor_ceil_sorted_lookup();
     hidden_canyon();
     eager_fjord();
     placid_vale();

@@ -12,6 +12,8 @@ namespace verdant_signal {
     void permute_indices_bit_reversal();
     void find_max_subarray_kadane();
     void find_duplicate_by_xor();
+    void remove_adjacent_duplicate_chars();
+    void floor_ceil_sorted_lookup();
 
 }
 
