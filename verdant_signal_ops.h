@@ -1,5 +1,5 @@
-#ifndef VERDANT_SIGNAL_H
-#define VERDANT_SIGNAL_H
+#ifndef VERDANT_SIGNAL_OPS_H
+#define VERDANT_SIGNAL_OPS_H
 
 #include <string>
 #include <vector>
@@ -10,6 +10,8 @@ namespace verdant_signal {
     void check_banker_safe_state();
     void simulate_leaky_bucket();
     void permute_indices_bit_reversal();
+    void find_max_subarray_kadane();
+    void find_duplicate_by_xor();
 
 }
 

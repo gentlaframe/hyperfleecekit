@@ -10,6 +10,8 @@ int main() {
     verdant_signal::check_banker_safe_state();
     verdant_signal::simulate_leaky_bucket();
     verdant_signal::permute_indices_bit_reversal();
+    verdant_signal::find_max_subarray_kadane();
+    verdant_signal::find_duplicate_by_xor();
     hidden_canyon();
     eager_fjord();
     placid_vale();

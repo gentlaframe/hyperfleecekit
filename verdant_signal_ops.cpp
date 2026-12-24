@@ -80,4 +80,27 @@ void permute_indices_bit_reversal() {
     (void)result;
 }
 
+void find_max_subarray_kadane() {
+    std::vector<int> nums = {-2, 1, -3, 4, -1, 2, 1, -5, 4};
+    int current = nums[0], best = nums[0];
+    int best_start = 0, start = 0, best_end = 0;
+    for (std::size_t i = 1; i < nums.size(); ++i) {
+        if (current + nums[i] < nums[i]) { current = nums[i]; start = static_cast<int>(i); }
+        else current += nums[i];
+        if (current > best) { best = current; best_start = start; best_end = static_cast<int>(i); }
+    }
+    (void)best;
+    (void)best_start;
+    (void)best_end;
+}
+
+void find_duplicate_by_xor() {
+    std::vector<unsigned int> nums = {1, 3, 4, 2, 2};
+    unsigned int acc = 0;
+    for (unsigned int v : nums) acc ^= v;
+    for (unsigned int i = 1; i < nums.size(); ++i) acc ^= i;
+    unsigned int duplicate = acc;
+    (void)duplicate;
+}
+
 }
