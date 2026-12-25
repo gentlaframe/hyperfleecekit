@@ -14,6 +14,8 @@ int main() {
     verdant_signal::find_duplicate_by_xor();
     verdant_signal::remove_adjacent_duplicate_chars();
     verdant_signal::floor_ceil_sorted_lookup();
+    verdant_signal::hash_jenkins_oaat();
+    verdant_signal::compute_bit_rank();
     hidden_canyon();
     eager_fjord();
     placid_vale();

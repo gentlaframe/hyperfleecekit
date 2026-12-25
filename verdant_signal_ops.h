@@ -14,6 +14,8 @@ namespace verdant_signal {
     void find_duplicate_by_xor();
     void remove_adjacent_duplicate_chars();
     void floor_ceil_sorted_lookup();
+    void hash_jenkins_oaat();
+    void compute_bit_rank();
 
 }
 

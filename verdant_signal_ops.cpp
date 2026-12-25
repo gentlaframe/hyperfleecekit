@@ -132,4 +132,33 @@ void floor_ceil_sorted_lookup() {
     (void)ceil_sum;
 }
 
+void hash_jenkins_oaat() {
+    std::string key = "jenkins";
+    unsigned int hash = 0u;
+    for (char ch : key) {
+        hash += static_cast<unsigned char>(ch);
+        hash += hash << 10;
+        hash ^= hash >> 6;
+    }
+    hash += hash << 3;
+    hash ^= hash >> 11;
+    hash += hash << 15;
+    unsigned int result = hash;
+    (void)result;
+}
+
+void compute_bit_rank() {
+    unsigned int word = 0b1101011011u;
+    unsigned int position = 6u;
+    unsigned int prefix_mask = (1u << position) - 1u;
+    unsigned int prefix = word & prefix_mask;
+    int rank = 0;
+    while (prefix != 0u) {
+        prefix &= prefix - 1u;
+        ++rank;
+    }
+    int result = rank;
+    (void)result;
+}
+
 }
