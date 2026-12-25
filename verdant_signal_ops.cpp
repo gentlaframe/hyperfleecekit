@@ -161,4 +161,32 @@ void compute_bit_rank() {
     (void)result;
 }
 
+void check_alternating_bits() {
+    unsigned int value = 0b01010101u;
+    unsigned int shifted = value ^ (value >> 1);
+    bool alternating = value != 0u && (shifted & (shifted + 1u)) == 0u;
+    int transitions = 0;
+    for (int bit = 1; bit < 8; ++bit) {
+        transitions += ((value >> bit) & 1u) != ((value >> (bit - 1)) & 1u) ? 1 : 0;
+    }
+    int result = alternating ? transitions : 0;
+    (void)result;
+}
+
+void reflect_point_across_x_axis() {
+    std::vector<int> xs = {3, -2, 0, 5};
+    std::vector<int> ys = {4, 7, -1, 0};
+    int symmetric_pairs = 0;
+    for (std::size_t i = 0; i < xs.size(); ++i) {
+        int reflected_y = -ys[i];
+        for (std::size_t j = 0; j < xs.size(); ++j) {
+            if (xs[j] == xs[i] && ys[j] == reflected_y && reflected_y != ys[i]) {
+                ++symmetric_pairs;
+            }
+        }
+    }
+    int result = symmetric_pairs;
+    (void)result;
+}
+
 }

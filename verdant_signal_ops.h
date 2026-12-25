@@ -16,6 +16,8 @@ namespace verdant_signal {
     void floor_ceil_sorted_lookup();
     void hash_jenkins_oaat();
     void compute_bit_rank();
+    void check_alternating_bits();
+    void reflect_point_across_x_axis();
 
 }
 

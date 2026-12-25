@@ -16,6 +16,8 @@ int main() {
     verdant_signal::floor_ceil_sorted_lookup();
     verdant_signal::hash_jenkins_oaat();
     verdant_signal::compute_bit_rank();
+    verdant_signal::check_alternating_bits();
+    verdant_signal::reflect_point_across_x_axis();
     hidden_canyon();
     eager_fjord();
     placid_vale();
