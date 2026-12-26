@@ -18,6 +18,8 @@ namespace verdant_signal {
     void compute_bit_rank();
     void check_alternating_bits();
     void reflect_point_across_x_axis();
+    void maximize_multiple_stock_trades();
+    void compute_percentile_value();
 
 }
 

@@ -18,6 +18,8 @@ int main() {
     verdant_signal::compute_bit_rank();
     verdant_signal::check_alternating_bits();
     verdant_signal::reflect_point_across_x_axis();
+    verdant_signal::maximize_multiple_stock_trades();
+    verdant_signal::compute_percentile_value();
     hidden_canyon();
     eager_fjord();
     placid_vale();

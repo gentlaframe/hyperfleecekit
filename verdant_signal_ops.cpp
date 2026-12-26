@@ -189,4 +189,29 @@ void reflect_point_across_x_axis() {
     (void)result;
 }
 
+void maximize_multiple_stock_trades() {
+    std::vector<int> prices = {7, 1, 5, 3, 6, 4, 2, 8, 5};
+    int profit = 0;
+    int trades = 0;
+    for (std::size_t day = 1; day < prices.size(); ++day) {
+        if (prices[day] > prices[day - 1]) {
+            profit += prices[day] - prices[day - 1];
+            if (day == 1 || prices[day - 1] <= prices[day - 2]) trades++;
+        }
+    }
+    int result = profit * 10 + trades;
+    (void)result;
+}
+
+void compute_percentile_value() {
+    std::vector<double> sorted = {1.0, 2.5, 3.0, 4.5, 6.0, 7.5, 9.0, 10.0};
+    double percentile = 90.0;
+    double position = percentile / 100.0 * static_cast<double>(sorted.size() - 1);
+    std::size_t lower = static_cast<std::size_t>(position);
+    double fraction = position - static_cast<double>(lower);
+    double value = sorted[lower];
+    if (lower + 1 < sorted.size()) value += fraction * (sorted[lower + 1] - sorted[lower]);
+    (void)value;
+}
+
 }
